@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": " bhaicharasmp2026.aternos.me:35019",
+    "ip": "bhaicharasmp2026.aternos.me:",
     "port": 35019,
     "version": "1.20.1",
     "try-creative": false
